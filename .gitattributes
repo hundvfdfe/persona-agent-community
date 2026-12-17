@@ -1,0 +1,25 @@
+# Normalize every text file to LF in the repository.
+# Rationale: the published package must not contain CRLF (npm/pnpm rejects
+# CRLF in bin scripts with [ERR_PNPM_BIN_CRLF]) and a mixed checkout makes
+# scripts/build.js output depend on the machine's autocrlf setting.
+* text=auto eol=lf
+
+# Windows launchers stay CRLF so cmd.exe/notepad keep working after a clone.
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Binary assets: never touch these bytes (no EOL conversion, no diff).
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.mp3 binary
+*.wav binary
+*.mp4 binary
+*.zip binary
+*.tgz binary

@@ -1,0 +1,92 @@
+# 本地运行数据：绝不进 git / npm 包
+node_modules/
+persona-agent-data/
+data/
+runtime/
+archive/
+media_library/
+backups/
+logs/
+tmp/
+*.log
+*.tgz
+*.bak
+*.bak-*
+settings.secrets.json
+settings.json
+控制台地址.txt
+
+# 说明：仓库只放代码、测试、文档与原创/已清权素材；真实聊天、账号登录态、二维码、截图、声纹、密钥一律保存在 `persona-agent-data/`，并在 `.gitignore` / `.npmignore` 中排除。
+
+# Live2D 本地可选包：不随仓库/分发
+extras/live2d/lib/
+extras/live2d/assets/
+
+# 素材备份（ref-persona.cat.bak.png 这类，体积大且不是发布素材）
+src/assets/**/*.bak.*
+
+# 桌面本地 Electron 二进制 / 依赖
+desktop/electron-pkg/
+desktop/node_modules/
+
+# 临时脚本 / 调试产物（不许进仓库）
+tmp-*
+tmp/
+tmp-run*/
+tmp-ts/
+scripts_/
+*.tmp
+qw-quality/
+tts-warm.log
+pa-fresh*/
+
+# Python / 脚本运行残留
+__pycache__/
+*.pyc
+*.pyo
+
+# 恢复/备份/压缩产物（*.bak 已在上方；这里挡住 xxx.bak.png 这类多段后缀）
+*.recovered
+*.bak.*
+*.zip
+
+# 内部开发产物 / 审计截图 / 设计工作台运行产物（含真实账号与调试日志，不随仓库公开）
+ui-design-runs/
+
+# 构建产物（npm 发布时由 scripts/build.js 现场生成；仓库只留源码）
+lib/
+dist/
+
+# 仓库根 vendor/（平台/桥接工具）已在社区版整体移除，绝不再进仓库；注意 src/vendor/ 是页面 JS 库，不在此列
+/vendor/
+
+# 自检输出 / 缓存 / 运行期自适应状态
+.test-out/
+adaptive*.json
+HANDOVER*
+*.tsbuildinfo
+
+
+# 角色参考图：形象权利不随本项目分发，由使用者自行提供（2026-11-27）
+src/assets/comfy/ref-persona.png
+src/assets/comfy/ref-persona*.png
+
+# 本机专属 / 补丁备份 / 快照（含本机绝对路径与旧版私人字段，不进仓库）
+*.lnk
+_patch_backup_*/
+snapshots/
+lib.bak-*/
+*.bak-*/
+
+# 用户上传素材目录（表情包、参考图等，由使用者自备）
+src/assets/emoji-uploads/
+src/assets/comfy/uploads/
+
+# 一次性本机补丁脚本（写死了本机绝对路径，只作历史存档）
+scripts/pd1.py
+
+# 连接器的本机配置：每台机器各不相同（命令路径、账号工具位置），绝不提交
+connectors/*/config.json
+connectors/bindings.json
+# 默认连接器产出的人工发布成品
+outbox/

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "// 说明": "本仓库用 Node 原生类型剥离构建（scripts/build.js），源码里的 import 带 .ts 扩展名。这里只做类型检查（noEmit），不参与构建。",
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": [],
+    /* 先能过，再逐步收紧：当前源码由「剥类型」流程产生，大量字段只靠运行时保证。
+       把 strict 打开会一次冒出上千条，建议按目录逐步打开。 */
+    "strict": false,
+    "noImplicitAny": false,
+    "strictNullChecks": false,
+    "checkJs": false
+  },
+  "include": ["src/**/*.ts", "test/**/*.ts", "scripts/**/*.mjs"],
+  "exclude": ["node_modules", "lib", "tmp", "tmp-*", "docs", "vendor"]
+}

@@ -1,0 +1,13 @@
+{
+  "_说明": "复制成同目录下的 config.json（已在 .gitignore 里，不会被提交）。这里只放本机的东西：你的工具路径、日志目录、账号目录。",
+  "publishCommand": "",
+  "publishReady": false,
+  "logDir": "",
+  "capabilities": {
+    "_说明": "覆盖 index.js 里的声明。实现了几项就写几项，别多写。",
+    "publish": [],
+    "receive": false,
+    "feed": false,
+    "platforms": []
+  }
+}

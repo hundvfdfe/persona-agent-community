@@ -1,0 +1,38 @@
+{
+  "name": "persona-agent-community",
+  "version": "0.1.0",
+  "description": "本地优先的陪伴型 Agent 内核：记忆、人格、情绪、日程、本地媒体生成与可视化控制台。平台对接不在本仓库内，由 connectors/ 以通用接口提供。",
+  "keywords": ["ai-agent", "local-first", "persona", "long-term-memory", "companion", "self-hosted"],
+  "type": "module",
+  "license": "AGPL-3.0-or-later",
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./console": "./lib/console.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "persona-agent": "./lib/cli.js"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "prepare": "node scripts/build.js",
+    "start": "node lib/cli.js serve",
+    "typecheck": "node scripts/typecheck.mjs"
+  },
+  "files": [
+    "lib/",
+    "connectors/",
+    "README.md",
+    "ACCEPTABLE_USE.md",
+    "docs/",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "dependencies": {}
+}
+

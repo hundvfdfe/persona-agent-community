@@ -1,0 +1,211 @@
+{
+  "version": 2,
+  "updatedAt": "2026-10-31T11:39:04.909Z",
+  "tips": {
+    "field.memory.g0MinScore": {
+      "text": "G1 绝对分下限",
+      "what": "G1 绝对分下限",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.memory.g1MinMargin": {
+      "text": "G1 margin 下限",
+      "what": "G1 margin 下限",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.memory.confHigh": {
+      "text": "置信·高",
+      "what": "置信·高",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.memory.confMid": {
+      "text": "置信·中",
+      "what": "置信·中",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.memory.wBaseOwner": {
+      "text": "w_base 主用户",
+      "what": "w_base 主用户",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.memory.wBaseOther": {
+      "text": "w_base 其他来源",
+      "what": "w_base 其他来源",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.memory.foldWatermark": {
+      "text": "折叠水位",
+      "what": "折叠水位",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.memory.coldThreshold": {
+      "text": "冷层阈值",
+      "what": "冷层阈值",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.memory.flashArousal": {
+      "text": "flash 唤醒阈值",
+      "what": "flash 唤醒阈值",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.retrieval.rerank.enabled": {
+      "text": "检索重排（模型）：混合召回 Top-50 → 重排取 Top-5；不可用自动降级 RRF",
+      "what": "检索重排（模型）",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.retrieval.rerank.model": {
+      "text": "重排模型：留空=用主模型；思考型主模型会被推理吃光额度，建议填一个非思考模型",
+      "what": "重排模型",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.retrieval.rerank.baseUrl": {
+      "text": "重排模型 baseUrl：留空=同主模型端点",
+      "what": "重排模型 baseUrl",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.retrieval.rerank.apiKey": {
+      "text": "重排模型 apiKey",
+      "what": "重排模型 apiKey",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.retrieval.rerank.maxTokens": {
+      "text": "重排输出额度：非思考模型 64 够用；思考型给到 2048 也可能被推理吃光",
+      "what": "重排输出额度",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.retrieval.rerank.timeoutMs": {
+      "text": "重排超时（ms）",
+      "what": "重排超时（ms）",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.proactive.impulseThreshold": {
+      "text": "主动冲动阈值：由 社交驱力 + 距上次互动时长 + 情绪唤醒 - 疲劳 计算；低于阈值不发",
+      "what": "主动冲动阈值",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.proactive.scoreThreshold": {
+      "text": "评分阈值",
+      "what": "评分阈值",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.proactive.dailyGuarantee": {
+      "text": "每日保底主动：14:00–22:00 如果今天还一次都没主动找你，就至少触发一次。",
+      "what": "保底开关",
+      "effect": "仍受静默时段、断点锁、每日上限约束；关掉就完全按评分触发。"
+    },
+    "field.proactive.downgradeAfterNoReply": {
+      "text": "无回应降频阈值",
+      "what": "无回应降频阈值",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.proactive.downgradeFactor": {
+      "text": "降频系数",
+      "what": "降频系数",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.proactive.revalidateWindowMin": {
+      "text": "重评窗口(分钟)",
+      "what": "重评窗口(分钟)",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.model.organizer.providerId": {
+      "text": "整理模型 Provider：从 Provider 列表任选；留空 = 跟随主模型",
+      "what": "整理模型 Provider",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.model.organizer.model": {
+      "text": "整理模型 model：留空 = 用所选 Provider 的 model；不再写死 7B",
+      "what": "整理模型 model",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.persona.bindings": {
+      "text": "人格绑定（Provider/记忆绑定，JSON）：{ \"任意人格ID\": { \"providerId\": \"p-local\", \"memoryBind\": false } }；控制台人格页可视化编辑",
+      "what": "人格绑定（Provider/记忆绑定，JSON）",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.emotion.fastHalfLifeMin": {
+      "text": "快情绪半衰期（分钟）",
+      "what": "快情绪半衰期（分钟）",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.emotion.moodHalfLifeH": {
+      "text": "慢心境半衰期（小时）",
+      "what": "慢心境半衰期（小时）",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.emotion.baseline.p": {
+      "text": "P 基线",
+      "what": "P 基线",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.emotion.baseline.a": {
+      "text": "A 基线",
+      "what": "A 基线",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.emotion.baseline.d": {
+      "text": "D 基线",
+      "what": "D 基线",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.privacy.piiModelEnabled": {
+      "text": "PII 模型层：可选；低置信直接放行，不做疑似记录",
+      "what": "PII 模型层",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.privacy.blockNotice": {
+      "text": "拦截提示方式",
+      "what": "拦截提示方式",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.privacy.nightReview": {
+      "text": "夜间隐私复核：巩固第三阶段重扫最近 200 条归档，统计需要打码的条目",
+      "what": "夜间隐私复核",
+      "effect": "保存后生效；不确定就保持默认。"
+    },
+    "field.voice.enabled": {
+      "text": "语音输出总开关：关闭后绝不调用任何 TTS，文字回复不受影响。",
+      "what": "语音总开关",
+      "effect": "关掉后在线不花钱、本地不占显存；打开后按下面的后端与调度策略合成。"
+    },
+    "field.voice.mode": {
+      "text": "显存调度模式：自动判断 / 极速并行 / 分时复用（Swap）/ CPU 兜底。",
+      "what": "显存调度",
+      "effect": "每次合成前按显存余量决定；选「自动」最省心。"
+    },
+    "field.voice.backend": {
+      "text": "TTS 后端：Windows SAPI（本机 CPU）、GPT-SoVITS 本地 HTTP、ChatTTS、CosyVoice、Qwen3-TTS 或 OpenAI 兼容在线服务。",
+      "what": "合成引擎",
+      "effect": "换后端后下一句语音就用新引擎；本地后端需要先把服务起起来。"
+    },
+    "field.voice.fallbackChain": {
+      "text": "强引擎失败时自动回退：选中的引擎没装、没配或合成失败时，自动改走本机可用的 GPT-SoVITS / SAPI。",
+      "what": "分发兼容",
+      "effect": "开着最稳：高配电脑用强引擎，低配或没装引擎的电脑仍能出声；关掉就只用选中的后端，失败改发文字。"
+    },
+    "field.voice.idleUnloadMin": {
+      "text": "TTS 空闲多久后卸载：超时释放语音模型显存。",
+      "what": "空闲卸载",
+      "effect": "只卸载 TTS，主模型不因此卸载；调大利于连续说话，调小省显存。"
+    },
+    "field.voice.refAudio": {
+      "text": "音色参考音频路径：5–10 秒清晰人声，GPT-SoVITS 零样本克隆用它定音色。",
+      "what": "参考音频",
+      "effect": "换参考音频等于换音色；中性情绪用这条，开心/难过各有单独参考。"
+    },
+    "field.voice.refText": {
+      "text": "中性参考音频对应的台词原文，必须和参考音频里念的内容一致。",
+      "what": "参考台词",
+      "effect": "对不上会让克隆音色跑偏；只影响相似度，不影响是否出声。"
+    },
+    "page.proposals": {
+      "text": "这是 AI 半夜自己复习后给出的优化方案，等你拍板；批准前会先快照当前人格，可回滚。",
+      "what": "自动提议",
+      "effect": "批准会生成新的人格版本；拒绝不会改动任何东西。"
+    },
+    "page.voice": {
+      "text": "语音输出设置：总开关关闭后绝不调用任何 TTS（在线不花钱、本地不占显存）；显存调度自动在极速并行/分时复用/CPU 兜底间切换。",
+      "what": "语音系统",
+      "effect": "修改后下一次合成立即按新模式执行，所有切换写入审计。"
+    }
+  }
+}
